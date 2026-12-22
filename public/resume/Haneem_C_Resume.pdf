@@ -1,0 +1,71 @@
+%PDF-1.4
+1 0 obj << /Type /Catalog /Pages 2 0 R >> endobj
+2 0 obj << /Type /Pages /Kids [3 0 R] /Count 1 >> endobj
+3 0 obj << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >> endobj
+4 0 obj << /Length 1496 >> stream
+BT
+/F1 18 Tf
+50 760 Td
+(HANEEM C) Tj
+/F1 10 Tf
+0 -18 Td
+(Full Stack Developer | Kerala, India) Tj
+0 -14 Td
+(Email: haneem9633@gmail.com | GitHub: https://github.com/Haneem-c) Tj
+0 -14 Td
+0 -10 Td
+(EXPERIENCE) Tj
+0 -14 Td
+(Bistux Solutions - Full Stack Developer \(2+ years\)) Tj
+0 -14 Td
+(- Developing and maintaining CRM and cloud communication web applications.) Tj
+0 -14 Td
+(- Frontend development with React.js, Redux, JavaScript, and TypeScript.) Tj
+0 -14 Td
+(- Backend REST APIs, authentication, lead management, and agent dashboards in Node.js.) Tj
+0 -14 Td
+(- Apache Cassandra persistence and GitLab CI/CD Linux deployments.) Tj
+0 -14 Td
+0 -10 Td
+(PROJECTS) Tj
+0 -14 Td
+(hoys - CRM and Cloud Communication Platform \(Bistux Solutions\)) Tj
+0 -14 Td
+(ChatFlow - AI-Powered WhatsApp Automation Platform \(Independent\)) Tj
+0 -14 Td
+(Padhana - AI-Powered Learning Platform \(Independent\)) Tj
+0 -14 Td
+0 -10 Td
+(SKILLS) Tj
+0 -14 Td
+(Frontend: React.js, Redux, JavaScript, TypeScript, Next.js, Material UI) Tj
+0 -14 Td
+(Backend: Node.js, Express.js, REST APIs, Authentication, Webhooks, Background Jobs) Tj
+0 -14 Td
+(Databases: PostgreSQL, Cassandra, Redis, Supabase, pgvector) Tj
+0 -14 Td
+(AI & Automation: LLM integration, RAG, Vector embeddings, Semantic search, Gemini AI, WhatsApp Cloud API) Tj
+0 -14 Td
+(Infrastructure: Git, GitLab, Docker, CI/CD, Linux) Tj
+0 -14 Td
+0 -10 Td
+(EDUCATION) Tj
+0 -14 Td
+(Bachelor of Computer Applications \(BCA\), IGNOU - Currently pursuing) Tj
+0 -14 Td
+ET
+endstream
+endobj
+5 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >> endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000001789 00000 n 
+trailer << /Size 6 /Root 1 0 R >>
+startxref
+1859
+%%EOF
